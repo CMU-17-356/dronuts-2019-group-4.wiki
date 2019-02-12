@@ -37,7 +37,7 @@ userSchema = {email: String, //contains @ <br/>
 			streetname: String,<br/>
 			city: String,<br/>
 			state: String,<br/>
-			zipcode: String, //Format 12345, 12345-6789 or 12345 6789}]//user can have multiple addresses saved <br/>
+			zipcode: String, //Format 12345, 12345-6789 or 12345 6789}] <br/>//user can have multiple addresses saved <br/>
 }<br/>
 <br/>
 droneSchema = {<br/>
