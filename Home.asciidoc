@@ -1,16 +1,17 @@
 Welcome to the dronuts-2019-group-4 wiki!
 **Data Model Examples**
-user example { email: "ma@andrew.cmu.edu",
-		username: "machang",
-		isCustomer: 1,
-		password: "asdaFDFD",
-		birthdate: "07-01-2000",
-		addresses: [{ number: "5000",
-			streetname: "Forbes Ave",
-			city: "Pittsburgh",
-			state: "PA",
-			zipcode: "19063"
-		}]}
+
+user example 
+{ email: "ma@andrew.cmu.edu",
+username: "machang",
+isCustomer: 1,
+password: "asdaFDFD",
+birthdate: "07-01-2000",
+addresses: [{ number: "5000",
+streetname: "Forbes Ave",
+city: "Pittsburgh",
+state: "PA",			
+zipcode: "19063"}]}
 
 order example {address: {
 			number: "5000",
