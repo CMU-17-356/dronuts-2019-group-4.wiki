@@ -1,5 +1,5 @@
 Welcome to the dronuts-2019-group-4 wiki!
-[Michael Paper Prototype](Michael Paper Prototype.pdf "Michael Paper Prototype PDF")
+[Michael Paper Prototype](Michael-Paper-Prototypes.pdf "Michael Paper Prototype PDF")
 <br/>**Data Model Examples**
 <br/><br/>
 user example <br/>
