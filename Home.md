@@ -53,7 +53,7 @@ orderSchema = {<br/>
 			streetname: String,<br/>
 			city: String,<br/>
 			state: String,<br/>
-			zipcode: String, //Format 12345, 12345-6789 or 12345 6789 <br/>
+			zipcode: String, //Format 12345, 12345-6789 or 12345 6789 
 		},<br/>
 	donuts: [String], <br/>
     price_dollars:Int, //positive <br/> 
