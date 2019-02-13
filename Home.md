@@ -5,7 +5,8 @@ We addressed Story [Menu and Cart](https://github.com/CMU-17-356/dronuts-2019-gr
 
 **PAPER PROTOTYPES** <br/>
 [Michael Paper Prototypes](Michael-Paper-Prototypes.pdf "Michael Paper Prototype PDF")<br/>
-[Saransh's Paper Prototypes](Saransh_paper_prototypes.pdf "Saransh's Paper Prototypes PDF")
+[Saransh's Paper Prototypes](Saransh_paper_prototypes.pdf "Saransh's Paper Prototypes PDF")<br/>
+[Benji's Paper Prototypes](https://github.com/CMU-17-356/dronuts-2019-group-4/tree/master/paper_designs/benji)
 <br/><br/>
 <br/>**Data Model Examples**
 <br/><br/>
