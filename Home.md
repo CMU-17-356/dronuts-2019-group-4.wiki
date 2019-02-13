@@ -1,4 +1,8 @@
 Welcome to the dronuts-2019-group-4 wiki! <br/><br/>
+
+**REACT FRONTEND**<br/>
+We addressed Story [Menu and Cart](https://github.com/CMU-17-356/dronuts-2019-group-4/issues/2)<br/>
+
 **PAPER PROTOTYPES** <br/>
 [Michael Paper Prototypes](Michael-Paper-Prototypes.pdf "Michael Paper Prototype PDF")<br/>
 [Saransh's Paper Prototypes](Saransh_paper_prototypes.pdf "Saransh's Paper Prototypes PDF")
